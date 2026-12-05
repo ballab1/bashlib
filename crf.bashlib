@@ -251,28 +251,33 @@ function crf::prepareEnvironment()
 
         # make functions available which are needed by crf::runScript "$_name"
         export -f cbf::propertiesFile
-        export -f crf::alreadyFixed
-        export -f crf::currentUser
+        export -f crf::BIN
         export -f crf::ENV
         export -f crf::LIB
+        export -f crf::RT_ENVIRON
+        export -f crf::RT_ENVIRON_PREFIX
+        export -f crf::STARTUP
+        export -f crf::alreadyFixed
+        export -f crf::currentUser
         export -f crf::fixupDirectory
         export -f crf::propertiesFile
+        export -f crf::runtimeProperty
         export -f environ::OSid
         export -f lib::file_env
         export -f lib::functions
         export -f lib::getFiles
         export -f lib::getGroupNameOfUser
-        export -f lib::getUserInfo
         export -f lib::getProperty
         export -f lib::getUID
+        export -f lib::getUserInfo
         export -f lib::lookupId
         export -f lib::updatePropertyFile
-        export -f trap::die
         export -f term::codes
-        export -f term::codes_FOREGROUND
         export -f term::codes_ATTR_RESET
+        export -f term::codes_FOREGROUND
         export -f term::decode
         export -f term::log
+        export -f trap::die
         export -f uidgid::verifyUserExists
 
         # execute scripts in sorted order
